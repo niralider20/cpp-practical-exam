@@ -17,7 +17,7 @@ public:
         balance = initialBalance;
     }
     
-   
+
     void credit(double amount) {
         if(amount > 0) {
             balance += amount;
@@ -28,7 +28,7 @@ public:
         }
     }
     
-   
+
     void debit(double amount) {
         if(amount > 0) {
             if(amount <= balance) {
@@ -85,7 +85,7 @@ int main() {
     account1.credit(-100.0);
     cout << endl;
     
-  
+
     account1.displayBalance();
     
     
